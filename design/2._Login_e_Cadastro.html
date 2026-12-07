@@ -1,0 +1,282 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PS — Login e Cadastro</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="27e50b2da7517221===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'azul-vibrante': '#44ACFF',
+        'on-azul-vibrante': '#001D33',
+        'azul-vibrante-tint': '#E8F1FF',
+        'on-azul-vibrante-tint': '#003354',
+        'azul-claro': '#89D4FF',
+        'on-azul-claro': '#001E2C',
+        'azul-claro-tint': '#E3F3FF',
+        'on-azul-claro-tint': '#00344A',
+        'rosa': '#FE9EC7',
+        'on-rosa': '#3D0023',
+        'rosa-tint': '#FFECF1',
+        'on-rosa-tint': '#5A1539',
+        'amarelo-pastel': '#F9F6C4',
+        'on-amarelo-pastel': '#1D1D01',
+        'amarelo-pastel-tint': '#FFFEE4',
+        'on-amarelo-pastel-tint': '#323210',
+        'surface': '#FBFCFF',
+        'on-surface': '#0B1C30',
+        'surface-white': '#FFFFFF',
+        'on-surface-white': '#0B1C30',
+        'surface-container-low': '#F3F7FD',
+        'on-surface-container-low': '#0B1C30',
+        'surface-container': '#E8F1FF',
+        'on-surface-container': '#0B1C30',
+        'surface-container-high': '#DBE3EF',
+        'on-surface-container-high': '#213145',
+        'on-surface-variant': '#505F76',
+        'outline': '#8292AA',
+        'outline-variant': '#D3E4FE',
+        'danger': '#BA1A1A',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FFDAD6',
+        'on-danger-container': '#410002',
+        'success': '#0F766E',
+        'on-success': '#FFFFFF',
+        'success-container': '#CCFBF1',
+        'on-success-container': '#042F2E',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Radio Canada"', 'sans-serif'],
+        'headline': ['"Radio Canada"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada:wght@600;700&amp;family=Poppins:wght@400;500;600&amp;family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <main class="min-h-screen w-full max-w-[390px] mx-auto bg-surface flex flex-col justify-between px-page-margin py-6 gap-5">
+    <!-- Top Brand Header -->
+    <header class="flex items-center justify-between">
+      <a href="../splash/Splash.html" class="inline-flex items-center gap-2">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMv8Z4gnW5Pu0dXyhyIz2g_KuEcgK2qYZpe3QtWwIEgAPNZrclNIwDLhB0aoYAvtuj6KXQrzOTYVpxj5EpKzBrI6J-Nm3zdFpTrxUFMJ_DTI14wTXJQB-5ByfQUpeQ-f9LMMP930DY-Meu41aBzvTQm2VJPwcSyeFHSMYfk62OkhVM8QvpGtZc6BXIY_acKTNADH9zXWro2E8nwuPlbM30wLTkVMG-T7dmZbPhFozr-nFoIfTw" alt="Logo PetSync" class="w-10 h-10 object-contain mix-blend-multiply shrink-0" data-stitch-original-src="de6d85729ef4b25e===../../images/petsync_logo.jpg">
+        <span class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">PetSync</span>
+      </a>
+      <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-rosa-tint text-on-rosa-tint font-label text-label-sm" data-design-text-token="label-sm">
+        <i data-lucide="heart" class="w-3.5 h-3.5" aria-hidden="true"></i>
+        Cuidado &amp; GPS
+      </span>
+    </header>
+
+    <!-- Discrete Dog & Cat Illustration -->
+    <section class="bg-surface-white rounded-xl border border-outline-variant p-3 shadow-sm">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrAPDc751gF2b-8hvZEM-F0CvKgnlUw5SlBcmdBvuh_is1qJNO6gLd6_WteXOzmP0Ih49all0FgWOW_hiMWfD8XtyyHQrkfupCq8fgq5jvN_vw3QfZJ20JLuWnhNr-HZ1_fGQ4S9ZQCNtRMencLtuAT87xOAuLXS7hpZUZZOApv9vumQ_bxdoqCJ3pXoI4Z0z7gr09mK3rrpmVQsrt3YrzTyfdrHhSQdPeWvRPzzyQslH1FHB2oOARpMnMV7gXcWjUXJ" alt="Ilustração minimalista de um cachorro e um gato lado a lado" class="w-full h-40 object-cover rounded-lg" data-stitch-original-src="8a577fb8cdadfdce===../../images/login_pets_illustration.jpg">
+    </section>
+
+    <!-- Segmented Auth Tabs -->
+    <section class="flex flex-col gap-4 flex-1">
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+        <div role="tablist" aria-label="Modo de acesso" class="grid grid-cols-2 gap-1 p-1 rounded-full bg-surface-container-low border border-outline-variant">
+          <button role="tab" id="tab-login" aria-selected="true" aria-controls="panel-login" tabindex="0" onclick="switchAuthTab(&#39;login&#39;)" class="py-2.5 px-4 rounded-full bg-azul-vibrante text-on-azul-vibrante font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Entrar</span>
+          </button>
+          <button role="tab" id="tab-register" aria-selected="false" aria-controls="panel-register" tabindex="-1" onclick="switchAuthTab(&#39;register&#39;)" class="py-2.5 px-4 rounded-full text-on-surface-variant font-label text-label-lg hover:text-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Criar conta</span>
+          </button>
+        </div>
+
+        <!-- Login Panel -->
+        <form id="panel-login" role="tabpanel" aria-labelledby="tab-login" onsubmit="handleAuthSubmit(event, &#39;login&#39;)" class="pt-5 flex flex-col gap-4">
+          <div class="flex flex-col gap-1">
+            <h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Bem-vindo de volta</h1>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Acompanhe seus pets e alertas da vizinhança.</p>
+          </div>
+
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">E-mail</span>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="absolute left-3.5 text-on-surface-variant pointer-events-none">
+                <i data-lucide="mail" class="w-4 h-4"></i>
+              </span>
+              <input type="email" required value="marina.silva@pspet.com.br" placeholder="seuemail@exemplo.com" inputmode="email" class="w-full rounded-DEFAULT border border-outline-variant bg-surface-white pl-10 pr-4 py-3 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-azul-vibrante focus:ring-2 focus:ring-azul-vibrante-tint focus:outline-none">
+            </div>
+          </label>
+
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Senha</span>
+            <div class="relative flex items-center">
+              <span aria-hidden="true" class="absolute left-3.5 text-on-surface-variant pointer-events-none">
+                <i data-lucide="lock" class="w-4 h-4"></i>
+              </span>
+              <input id="login-password" type="password" required value="••••••••" placeholder="Digite sua senha" autocomplete="current-password" class="w-full rounded-DEFAULT border border-outline-variant bg-surface-white pl-10 pr-11 py-3 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-azul-vibrante focus:ring-2 focus:ring-azul-vibrante-tint focus:outline-none">
+              <button type="button" onclick="togglePassword(&#39;login-password&#39;)" aria-label="Mostrar ou ocultar senha" class="absolute right-3 text-on-surface-variant hover:text-on-surface">
+                <i data-lucide="eye" class="w-4 h-4"></i>
+              </button>
+            </div>
+          </label>
+
+          <div class="flex items-center justify-between">
+            <label class="inline-flex items-center gap-2 text-body-sm text-on-surface-variant cursor-pointer">
+              <input type="checkbox" checked class="rounded-sm border-outline-variant text-azul-vibrante focus:ring-azul-vibrante">
+              <span data-design-text-token="body-sm">Manter conectado</span>
+            </label>
+            <button type="button" onclick="toggleRecovery(true)" class="font-label text-label-sm text-on-azul-vibrante-tint hover:underline" data-design-text-token="label-sm">
+              Esqueci minha senha
+            </button>
+          </div>
+
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 bg-rosa text-on-rosa font-label text-label-lg px-6 py-3.5 rounded-full shadow-sm hover:opacity-95 active:scale-[0.98] transition-transform duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Entrar</span>
+          </button>
+        </form>
+
+        <!-- Register Panel -->
+        <form id="panel-register" role="tabpanel" aria-labelledby="tab-register" onsubmit="handleAuthSubmit(event, &#39;register&#39;)" class="hidden pt-5 flex-col gap-4">
+          <div class="flex flex-col gap-1">
+            <h1 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Criar conta PS</h1>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Conecte sua coleira inteligente e proteja seus animais.</p>
+          </div>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Nome completo</span>
+            <input type="text" required placeholder="Ex.: Marina Silva" class="w-full rounded-DEFAULT border border-outline-variant bg-surface-white px-4 py-3 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-azul-vibrante focus:ring-2 focus:ring-azul-vibrante-tint focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">E-mail</span>
+            <input type="email" required placeholder="seuemail@exemplo.com" class="w-full rounded-DEFAULT border border-outline-variant bg-surface-white px-4 py-3 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-azul-vibrante focus:ring-2 focus:ring-azul-vibrante-tint focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Criar senha</span>
+            <input type="password" required placeholder="Mínimo 8 caracteres" class="w-full rounded-DEFAULT border border-outline-variant bg-surface-white px-4 py-3 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-azul-vibrante focus:ring-2 focus:ring-azul-vibrante-tint focus:outline-none">
+          </label>
+
+          <button type="submit" class="w-full inline-flex items-center justify-center gap-2 bg-azul-vibrante text-on-azul-vibrante font-label text-label-lg px-6 py-3.5 rounded-full shadow-sm hover:opacity-95 active:scale-[0.98] transition-transform duration-state-change">
+            <span data-design-text-token="label-lg">Criar minha conta</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Password Recovery Sheet -->
+    <div id="recovery-modal" class="hidden fixed inset-0 z-50 bg-on-surface/40 flex items-end justify-center">
+      <div class="w-full max-w-[390px] bg-surface-white rounded-t-xl p-6 flex flex-col gap-4 shadow-lg">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Recuperar senha</h2>
+          <button type="button" onclick="toggleRecovery(false)" aria-label="Fechar" class="w-9 h-9 rounded-full bg-surface-container-low inline-flex items-center justify-center text-on-surface">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+        </div>
+        <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+          Informe seu e-mail cadastrado para enviarmos um link de redefinição.
+        </p>
+        <input id="recovery-email" type="email" value="marina.silva@pspet.com.br" class="w-full rounded-DEFAULT border border-outline-variant bg-surface px-4 py-3 text-body-md text-on-surface">
+        <p id="recovery-feedback" class="hidden font-body text-body-sm text-on-success-container bg-success-container px-3 py-2 rounded-DEFAULT" data-design-text-token="body-sm">
+          Link de recuperação enviado! Verifique sua caixa de entrada.
+        </p>
+        <button type="button" onclick="sendRecovery()" class="w-full bg-azul-vibrante text-on-azul-vibrante font-label text-label-lg py-3 rounded-full">
+          <span data-design-text-token="label-lg">Enviar link de recuperação</span>
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    function switchAuthTab(mode) {
+      const loginTab = document.getElementById('tab-login');
+      const regTab = document.getElementById('tab-register');
+      const loginPanel = document.getElementById('panel-login');
+      const regPanel = document.getElementById('panel-register');
+      if (mode === 'login') {
+        loginTab.setAttribute('aria-selected', 'true');
+        regTab.setAttribute('aria-selected', 'false');
+        loginTab.className = 'py-2.5 px-4 rounded-full bg-azul-vibrante text-on-azul-vibrante font-label text-label-lg transition-colors duration-state-change';
+        regTab.className = 'py-2.5 px-4 rounded-full text-on-surface-variant font-label text-label-lg hover:text-on-surface transition-colors duration-state-change';
+        loginPanel.classList.remove('hidden');
+        loginPanel.classList.add('flex');
+        regPanel.classList.add('hidden');
+        regPanel.classList.remove('flex');
+      } else {
+        regTab.setAttribute('aria-selected', 'true');
+        loginTab.setAttribute('aria-selected', 'false');
+        regTab.className = 'py-2.5 px-4 rounded-full bg-azul-vibrante text-on-azul-vibrante font-label text-label-lg transition-colors duration-state-change';
+        loginTab.className = 'py-2.5 px-4 rounded-full text-on-surface-variant font-label text-label-lg hover:text-on-surface transition-colors duration-state-change';
+        regPanel.classList.remove('hidden');
+        regPanel.classList.add('flex');
+        loginPanel.classList.add('hidden');
+        loginPanel.classList.remove('flex');
+      }
+    }
+    function togglePassword(id) {
+      const el = document.getElementById(id);
+      el.type = el.type === 'password' ? 'text' : 'password';
+    }
+    function toggleRecovery(show) {
+      const modal = document.getElementById('recovery-modal');
+      modal.classList.toggle('hidden', !show);
+      document.getElementById('recovery-feedback').classList.add('hidden');
+    }
+    function sendRecovery() {
+      document.getElementById('recovery-feedback').classList.remove('hidden');
+    }
+    function handleAuthSubmit(e) {
+      e.preventDefault();
+      window.location.href = '../home/Home.html';
+    }
+  </script>
+
+
+</body></html>

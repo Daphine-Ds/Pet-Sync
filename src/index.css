@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  --color-azul-vibrante: #44ACFF;
+  --color-on-azul-vibrante: #001D33;
+  --color-azul-vibrante-tint: #E8F1FF;
+  --color-on-azul-vibrante-tint: #003354;
+
+  --color-azul-claro: #89D4FF;
+  --color-on-azul-claro: #001E2C;
+  --color-azul-claro-tint: #E3F3FF;
+  --color-on-azul-claro-tint: #00344A;
+
+  --color-rosa: #FE9EC7;
+  --color-on-rosa: #3D0023;
+  --color-rosa-tint: #FFECF1;
+  --color-on-rosa-tint: #5A1539;
+
+  --color-amarelo-pastel: #F9F6C4;
+  --color-on-amarelo-pastel: #1D1D01;
+  --color-amarelo-pastel-tint: #FFFEE4;
+  --color-on-amarelo-pastel-tint: #323210;
+
+  --color-surface: #FBFCFF;
+  --color-on-surface: #0B1C30;
+  --color-surface-white: #FFFFFF;
+  --color-on-surface-white: #0B1C30;
+  --color-surface-container-low: #F3F7FD;
+  --color-on-surface-container-low: #0B1C30;
+  --color-surface-container: #E8F1FF;
+  --color-on-surface-container: #0B1C30;
+  --color-surface-container-high: #DBE3EF;
+  --color-on-surface-container-high: #213145;
+  --color-on-surface-variant: #505F76;
+  --color-outline: #8292AA;
+  --color-outline-variant: #D3E4FE;
+
+  --color-danger: #BA1A1A;
+  --color-on-danger: #FFFFFF;
+  --color-danger-container: #FFDAD6;
+  --color-on-danger-container: #410002;
+
+  --color-success: #0F766E;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #CCFBF1;
+  --color-on-success-container: #042F2E;
+
+  --font-display: "Radio Canada", sans-serif;
+  --font-headline: "Radio Canada", sans-serif;
+  --font-title: "Poppins", sans-serif;
+  --font-body: "Poppins", sans-serif;
+  --font-label: "Poppins", sans-serif;
+  --font-mono: "Fragment Mono", monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-azul-vibrante);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

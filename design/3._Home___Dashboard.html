@@ -1,0 +1,320 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PS — Início</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="27e50b2da7517221===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'azul-vibrante': '#44ACFF',
+        'on-azul-vibrante': '#001D33',
+        'azul-vibrante-tint': '#E8F1FF',
+        'on-azul-vibrante-tint': '#003354',
+        'azul-claro': '#89D4FF',
+        'on-azul-claro': '#001E2C',
+        'azul-claro-tint': '#E3F3FF',
+        'on-azul-claro-tint': '#00344A',
+        'rosa': '#FE9EC7',
+        'on-rosa': '#3D0023',
+        'rosa-tint': '#FFECF1',
+        'on-rosa-tint': '#5A1539',
+        'amarelo-pastel': '#F9F6C4',
+        'on-amarelo-pastel': '#1D1D01',
+        'amarelo-pastel-tint': '#FFFEE4',
+        'on-amarelo-pastel-tint': '#323210',
+        'surface': '#FBFCFF',
+        'on-surface': '#0B1C30',
+        'surface-white': '#FFFFFF',
+        'on-surface-white': '#0B1C30',
+        'surface-container-low': '#F3F7FD',
+        'on-surface-container-low': '#0B1C30',
+        'surface-container': '#E8F1FF',
+        'on-surface-container': '#0B1C30',
+        'surface-container-high': '#DBE3EF',
+        'on-surface-container-high': '#213145',
+        'on-surface-variant': '#505F76',
+        'outline': '#8292AA',
+        'outline-variant': '#D3E4FE',
+        'danger': '#BA1A1A',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FFDAD6',
+        'on-danger-container': '#410002',
+        'success': '#0F766E',
+        'on-success': '#FFFFFF',
+        'success-container': '#CCFBF1',
+        'on-success-container': '#042F2E',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Radio Canada"', 'sans-serif'],
+        'headline': ['"Radio Canada"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada:wght@600;700&amp;family=Poppins:wght@400;500;600&amp;family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-surface flex flex-col pb-24">
+    <!-- Top App Header -->
+    <header class="px-page-margin pt-6 pb-4 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrBMv8Z4gnW5Pu0dXyhyIz2g_KuEcgK2qYZpe3QtWwIEgAPNZrclNIwDLhB0aoYAvtuj6KXQrzOTYVpxj5EpKzBrI6J-Nm3zdFpTrxUFMJ_DTI14wTXJQB-5ByfQUpeQ-f9LMMP930DY-Meu41aBzvTQm2VJPwcSyeFHSMYfk62OkhVM8QvpGtZc6BXIY_acKTNADH9zXWro2E8nwuPlbM30wLTkVMG-T7dmZbPhFozr-nFoIfTw" alt="Logo PetSync" class="w-12 h-12 object-contain mix-blend-multiply brightness-105 contrast-105 shrink-0" data-stitch-original-src="de6d85729ef4b25e===../../images/petsync_logo.jpg">
+        <div>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Marina Silva</p>
+          <h1 class="font-headline text-headline-md text-on-surface leading-tight" data-design-text-token="headline-md">Olá! Como está seu pet hoje?</h1>
+        </div>
+      </div>
+      <button type="button" onclick="simulateNotification()" aria-label="Simular notificação" class="relative w-10 h-10 rounded-full bg-surface-white border border-outline-variant inline-flex items-center justify-center text-on-surface hover:bg-surface-container-low shrink-0">
+        <i data-lucide="bell" class="w-5 h-5" aria-hidden="true"></i>
+        <span class="absolute top-2 right-2 w-2.5 h-2.5 rounded-full bg-rosa"></span>
+      </button>
+    </header>
+
+    <main class="px-page-margin flex flex-col gap-5">
+      <!-- Highlight Banner Card in Pastel Yellow (#F9F6C4) -->
+      <section class="bg-amarelo-pastel text-on-amarelo-pastel rounded-xl p-4 flex items-center justify-between gap-3 shadow-sm">
+        <div class="flex flex-col gap-1">
+          <span class="inline-flex items-center gap-1.5 font-label text-label-sm text-on-amarelo-pastel" data-design-text-token="label-sm">
+            <i data-lucide="shield-check" class="w-4 h-4" aria-hidden="true"></i>
+            Proteção ativa 24h
+          </span>
+          <p class="font-title text-title-md text-on-amarelo-pastel text-balance" data-design-text-token="title-md">
+            &#34;Seu pet protegido, onde quer que esteja.&#34;
+          </p>
+        </div>
+        <div class="w-11 h-11 rounded-full bg-surface-white inline-flex items-center justify-center shrink-0 text-on-amarelo-pastel">
+          <i data-lucide="sparkles" class="w-5 h-5" aria-hidden="true"></i>
+        </div>
+      </section>
+
+      <!-- Active Pet & Smart Collar Card -->
+      <section aria-label="Pet e coleira inteligente" class="bg-surface-white rounded-xl border border-outline-variant p-4 shadow-sm flex flex-col gap-4">
+        <div class="flex items-center gap-3.5">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCynQPrzQMt0G9CZGDFQ9b3c23uF6CCFVlyGoOGta9ikNUrtTJKgCKTHD9oYBpPSn6H9sHP3n2lt6sSo9eAt7rZNZ8r6QpGzP89hvmszkJFcNwr_dgCRKjDpGnxT-WPu0Q3_2azeSXaqowEZGZ1WvqT7mHzx-JdbsFvgHSwI3KL9VBX1qRtXzzmOF1hODBqpSEbo0Fz0zt2yJ_a8hRwZisJlw68YHehTzNtz6J_V_sokcQ" alt="Thor, Golden Retriever" class="w-16 h-16 rounded-lg object-cover border border-outline-variant shrink-0" data-stitch-original-src="73421733659195b7===../../images/pet_thor.jpg">
+          <div class="flex-1 min-w-0">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Thor</h2>
+              <span data-component-id="badge-status-safe" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">
+                Área segura
+              </span>
+            </div>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Golden Retriever • 3 anos</p>
+            <p class="font-mono text-mono-sm text-on-surface-variant mt-0.5" data-design-text-token="mono-sm">Coleira PS-4082</p>
+          </div>
+        </div>
+
+        <!-- Smart Collar Telemetry (Simulated) -->
+        <div class="grid grid-cols-2 gap-3">
+          <div class="bg-surface-container-low rounded-lg p-3 flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-DEFAULT bg-azul-claro-tint text-on-azul-claro-tint inline-flex items-center justify-center shrink-0">
+              <i data-lucide="battery-charging" class="w-4 h-4" aria-hidden="true"></i>
+            </div>
+            <div>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Bateria</p>
+              <p class="font-mono text-mono-sm font-semibold text-on-surface tabular-nums" data-design-text-token="mono-sm">86%</p>
+            </div>
+          </div>
+
+          <div class="bg-surface-container-low rounded-lg p-3 flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-DEFAULT bg-rosa-tint text-on-rosa-tint inline-flex items-center justify-center shrink-0">
+              <i data-lucide="navigation" class="w-4 h-4" aria-hidden="true"></i>
+            </div>
+            <div>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Localização</p>
+              <p class="font-body text-body-sm font-semibold text-on-surface" data-design-text-token="body-sm">Parque Ibirapuera</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5">
+          <a href="../coleira/ColeiraInteligente.html" class="inline-flex items-center justify-center gap-1.5 bg-azul-vibrante text-on-azul-vibrante font-label text-label-lg py-2.5 px-3 rounded-full hover:opacity-95 transition-opacity">
+            <i data-lucide="radio" class="w-4 h-4" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg">Painel Coleira</span>
+          </a>
+          <a href="../mapa/MapaAvistamentos.html" class="inline-flex items-center justify-center gap-1.5 bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-lg py-2.5 px-3 rounded-full hover:bg-surface-container transition-colors">
+            <i data-lucide="map" class="w-4 h-4" aria-hidden="true"></i>
+            <span data-design-text-token="label-lg">Ver no mapa</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Quick Shortcuts -->
+      <section aria-label="Atalhos rápidos" class="flex flex-col gap-3">
+        <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Ações rápidas</h2>
+        <div class="grid grid-cols-2 gap-3">
+          <a href="../registrar-perdido/RegistrarPerdido.html" class="bg-rosa-tint text-on-rosa-tint rounded-xl p-4 flex flex-col gap-2.5 border border-rosa hover:opacity-95 transition-opacity">
+            <div class="w-10 h-10 rounded-full bg-rosa text-on-rosa inline-flex items-center justify-center">
+              <i data-lucide="megaphone" class="w-5 h-5" aria-hidden="true"></i>
+            </div>
+            <span class="font-title text-title-md text-on-rosa-tint" data-design-text-token="title-md">Registrar pet perdido</span>
+            <span class="font-body text-body-sm text-on-rosa-tint" data-design-text-token="body-sm">Ativar alerta para vizinhos</span>
+          </a>
+
+          <a href="../pet-alerta/PetAlerta.html" class="bg-azul-claro-tint text-on-azul-claro-tint rounded-xl p-4 flex flex-col gap-2.5 border border-azul-claro hover:opacity-95 transition-opacity">
+            <div class="w-10 h-10 rounded-full bg-azul-claro text-on-azul-claro inline-flex items-center justify-center">
+              <i data-lucide="radar" class="w-5 h-5" aria-hidden="true"></i>
+            </div>
+            <span class="font-title text-title-md text-on-azul-claro-tint" data-design-text-token="title-md">Desaparecidos próximos</span>
+            <span class="font-body text-body-sm text-on-azul-claro-tint" data-design-text-token="body-sm">3 alertas no seu bairro</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Recent Notifications Area -->
+      <section aria-label="Notificações recentes" class="flex flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Notificações recentes</h2>
+          <a href="../pet-alerta/PetAlerta.html" class="font-label text-label-sm text-on-azul-vibrante-tint hover:underline" data-design-text-token="label-sm">Ver todas</a>
+        </div>
+
+        <div id="notifications-list" class="flex flex-col gap-2.5">
+          <article class="bg-surface-white rounded-xl border border-outline-variant p-3.5 flex items-start gap-3">
+            <div class="w-9 h-9 rounded-full bg-rosa-tint text-on-rosa-tint inline-flex items-center justify-center shrink-0">
+              <i data-lucide="alert-circle" class="w-4 h-4" aria-hidden="true"></i>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <p class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Alerta na Vila Mariana</p>
+                <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">14:20</span>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Luna (gata siamesa) vista próxima à Rua Domingos de Morais.</p>
+            </div>
+          </article>
+
+          <article class="bg-surface-white rounded-xl border border-outline-variant p-3.5 flex items-start gap-3">
+            <div class="w-9 h-9 rounded-full bg-success-container text-on-success-container inline-flex items-center justify-center shrink-0">
+              <i data-lucide="check-circle-2" class="w-4 h-4" aria-hidden="true"></i>
+            </div>
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-2">
+                <p class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Thor entrou na área segura</p>
+                <span class="font-mono text-mono-sm text-on-surface-variant tabular-nums" data-design-text-token="mono-sm">12:05</span>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Coleira PS-4082 sincronizada com sucesso (simulação).</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Toast for Simulated Notification -->
+    <div id="sim-toast" class="hidden fixed top-4 left-1/2 -translate-x-1/2 z-50 w-[350px] bg-on-surface text-surface-white rounded-xl p-3.5 shadow-lg flex items-center gap-3">
+      <div class="w-8 h-8 rounded-full bg-rosa text-on-rosa inline-flex items-center justify-center shrink-0">
+        <i data-lucide="bell-ring" class="w-4 h-4" aria-hidden="true"></i>
+      </div>
+      <div class="flex-1">
+        <p class="font-label text-label-sm text-surface-white" data-design-text-token="label-sm">Novo avistamento simulado!</p>
+        <p class="font-body text-body-sm text-azul-claro" data-design-text-token="body-sm">Vizinho registrou um pet encontrado a 400m.</p>
+      </div>
+    </div>
+
+    <!-- Fixed Bottom Navigation Bar (5 options) -->
+    <nav aria-label="Navegação principal" class="fixed bottom-0 inset-x-0 z-40 max-w-[390px] mx-auto bg-surface-white border-t border-outline-variant px-2 py-2">
+      <ul class="grid grid-cols-5 items-center">
+        <li>
+          <a href="../home/Home.html" aria-current="page" class="flex flex-col items-center gap-1 py-1 text-on-surface">
+            <span class="inline-flex items-center justify-center px-3.5 py-1 rounded-full bg-amarelo-pastel text-on-amarelo-pastel">
+              <i data-lucide="home" class="w-5 h-5" aria-hidden="true"></i>
+            </span>
+            <span class="font-label text-label-sm font-semibold text-on-surface" data-design-text-token="label-sm">Início</span>
+          </a>
+        </li>
+        <li>
+          <a href="../mapa/MapaAvistamentos.html" class="flex flex-col items-center gap-1 py-1 text-on-surface-variant hover:text-on-surface">
+            <span class="inline-flex items-center justify-center px-3.5 py-1 rounded-full">
+              <i data-lucide="map-pin" class="w-5 h-5" aria-hidden="true"></i>
+            </span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Mapa</span>
+          </a>
+        </li>
+        <li>
+          <a href="../meus-pets/MeusPets.html" class="flex flex-col items-center gap-1 py-1 text-on-surface-variant hover:text-on-surface">
+            <span class="inline-flex items-center justify-center px-3.5 py-1 rounded-full">
+              <i data-lucide="paw-print" class="w-5 h-5" aria-hidden="true"></i>
+            </span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Meus Pets</span>
+          </a>
+        </li>
+        <li>
+          <a href="../pet-alerta/PetAlerta.html" class="flex flex-col items-center gap-1 py-1 text-on-surface-variant hover:text-on-surface">
+            <span class="inline-flex items-center justify-center px-3.5 py-1 rounded-full">
+              <i data-lucide="bell" class="w-5 h-5" aria-hidden="true"></i>
+            </span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Alertas</span>
+          </a>
+        </li>
+        <li>
+          <a href="../perfil/PerfilConfiguracoes.html" class="flex flex-col items-center gap-1 py-1 text-on-surface-variant hover:text-on-surface">
+            <span class="inline-flex items-center justify-center px-3.5 py-1 rounded-full">
+              <i data-lucide="user" class="w-5 h-5" aria-hidden="true"></i>
+            </span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Perfil</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+
+  <script>
+    function simulateNotification() {
+      const toast = document.getElementById('sim-toast');
+      toast.classList.remove('hidden');
+      setTimeout(() => toast.classList.add('hidden'), 3500);
+    }
+  </script>
+
+
+</body></html>

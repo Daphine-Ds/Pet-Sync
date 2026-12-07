@@ -1,0 +1,6 @@
+{
+  "name": "PetSync",
+  "description": "Proteção inteligente para pets com coleira GPS simulada, mapa de avistamentos e rede de vizinhos PetAlerta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

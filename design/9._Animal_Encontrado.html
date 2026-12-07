@@ -1,0 +1,199 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PS — Animal Encontrado</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="27e50b2da7517221===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'azul-vibrante': '#44ACFF',
+        'on-azul-vibrante': '#001D33',
+        'azul-vibrante-tint': '#E8F1FF',
+        'on-azul-vibrante-tint': '#003354',
+        'azul-claro': '#89D4FF',
+        'on-azul-claro': '#001E2C',
+        'azul-claro-tint': '#E3F3FF',
+        'on-azul-claro-tint': '#00344A',
+        'rosa': '#FE9EC7',
+        'on-rosa': '#3D0023',
+        'rosa-tint': '#FFECF1',
+        'on-rosa-tint': '#5A1539',
+        'amarelo-pastel': '#F9F6C4',
+        'on-amarelo-pastel': '#1D1D01',
+        'amarelo-pastel-tint': '#FFFEE4',
+        'on-amarelo-pastel-tint': '#323210',
+        'surface': '#FBFCFF',
+        'on-surface': '#0B1C30',
+        'surface-white': '#FFFFFF',
+        'on-surface-white': '#0B1C30',
+        'surface-container-low': '#F3F7FD',
+        'on-surface-container-low': '#0B1C30',
+        'surface-container': '#E8F1FF',
+        'on-surface-container': '#0B1C30',
+        'surface-container-high': '#DBE3EF',
+        'on-surface-container-high': '#213145',
+        'on-surface-variant': '#505F76',
+        'outline': '#8292AA',
+        'outline-variant': '#D3E4FE',
+        'danger': '#BA1A1A',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FFDAD6',
+        'on-danger-container': '#410002',
+        'success': '#0F766E',
+        'on-success': '#FFFFFF',
+        'success-container': '#CCFBF1',
+        'on-success-container': '#042F2E',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '28px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Radio Canada"', 'sans-serif'],
+        'headline': ['"Radio Canada"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Fragment Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Radio+Canada:wght@600;700&amp;family=Poppins:wght@400;500;600&amp;family=Fragment+Mono&amp;display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>document.addEventListener('DOMContentLoaded', () => lucide.createIcons());</script>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen w-full max-w-[390px] mx-auto bg-surface flex flex-col pb-10">
+    <!-- Contextual Header -->
+    <header class="px-page-margin pt-6 pb-4 flex items-center gap-3">
+      <a href="../pet-alerta/PetAlerta.html" aria-label="Voltar" class="w-10 h-10 rounded-full bg-surface-white border border-outline-variant inline-flex items-center justify-center text-on-surface hover:bg-surface-container-low">
+        <i data-lucide="arrow-left" class="w-5 h-5" aria-hidden="true"></i>
+      </a>
+      <div>
+        <h1 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Animal Encontrado</h1>
+        <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Ajude a promover o reencontro seguro</p>
+      </div>
+    </header>
+
+    <main class="px-page-margin flex flex-col gap-4">
+      <form onsubmit="checkMatches(event)" class="flex flex-col gap-3.5">
+        <div class="bg-surface-white rounded-xl border border-dashed border-rosa p-4 flex items-center gap-3.5">
+          <div class="w-14 h-14 rounded-lg bg-rosa text-on-rosa inline-flex items-center justify-center shrink-0">
+            <i data-lucide="image-plus" class="w-6 h-6" aria-hidden="true"></i>
+          </div>
+          <div>
+            <p class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Foto do animal encontrado</p>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Facilita a comparação automática</p>
+          </div>
+        </div>
+
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Localização aproximada</span>
+          <input type="text" required value="Próximo ao Metrô Ana Rosa" class="w-full rounded-DEFAULT border border-outline-variant bg-surface-white px-4 py-2.5 text-body-md text-on-surface">
+        </label>
+
+        <div class="grid grid-cols-2 gap-3">
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Data</span>
+            <input type="date" required value="2026-12-07" class="w-full rounded-DEFAULT border border-outline-variant bg-surface-white px-3.5 py-2.5 text-body-md text-on-surface">
+          </label>
+          <label class="flex flex-col gap-1">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Horário</span>
+            <input type="time" required value="15:10" class="w-full rounded-DEFAULT border border-outline-variant bg-surface-white px-3.5 py-2.5 text-body-md text-on-surface">
+          </label>
+        </div>
+
+        <label class="flex flex-col gap-1">
+          <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Características observadas</span>
+          <textarea rows="2" class="w-full rounded-DEFAULT border border-outline-variant bg-surface-white px-4 py-2.5 text-body-md text-on-surface">Gata siamesa de olhos azuis usando coleira rosa.</textarea>
+        </label>
+
+        <div class="bg-amarelo-pastel text-on-amarelo-pastel rounded-xl p-3.5 flex items-start gap-2.5">
+          <i data-lucide="shield" class="w-5 h-5 shrink-0 mt-0.5" aria-hidden="true"></i>
+          <div>
+            <p class="font-label text-label-lg text-on-amarelo-pastel" data-design-text-token="label-lg">Contato protegido PS</p>
+            <p class="font-body text-body-sm text-on-amarelo-pastel" data-design-text-token="body-sm">Seu telefone permanece oculto; a conversa ocorre via chat seguro do aplicativo.</p>
+          </div>
+        </div>
+
+        <button type="submit" class="w-full inline-flex items-center justify-center gap-2 bg-rosa text-on-rosa font-label text-label-lg px-6 py-3.5 rounded-full shadow-sm">
+          <i data-lucide="search-check" class="w-4 h-4" aria-hidden="true"></i>
+          <span data-design-text-token="label-lg">Verificar possíveis correspondências</span>
+        </button>
+      </form>
+
+      <!-- Simulated Match Result -->
+      <section id="match-result" class="hidden bg-surface-white rounded-xl border border-azul-vibrante p-4 shadow-sm flex-col gap-3">
+        <div class="flex items-center justify-between">
+          <span class="font-label text-label-sm text-on-azul-vibrante-tint bg-azul-vibrante-tint px-2.5 py-0.5 rounded-full" data-design-text-token="label-sm">92% de compatibilidade (simulação)</span>
+          <span class="font-mono text-mono-sm text-on-surface-variant" data-design-text-token="mono-sm">450 m</span>
+        </div>
+        <div class="flex items-center gap-3">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDUuEuQmO2lOY-xRb1osZKKU3W51qyapPErNWhAC4ezqfnJeHBt_BMqZWn_mz4W6f1-lScf2t9DzOcOtzJkjULYcG1bG8jOyIij82FwW1iMrP6VUyJo-sitvOWxAyx0tNok_EZtjs2SXqdwCBrERb_2BLCn8oliXfKrmnIPAYYl4yFUbuQl5mcwS62xA0plo2KZJcRU_DH3AeoDE11sXvmzg-8uixA0FFvwxdf8RVCarw" alt="Luna" class="w-16 h-16 rounded-lg object-cover border border-outline-variant shrink-0" data-stitch-original-src="e9257d16cd1b8846===../../images/pet_luna.jpg">
+          <div class="flex-1">
+            <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Luna (Desaparecida hoje)</h2>
+            <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Gata siamesa • Vila Mariana</p>
+          </div>
+        </div>
+        <a href="../pet-alerta/PetAlerta.html" class="w-full text-center bg-rosa text-on-rosa font-label text-label-lg py-2.5 rounded-full">
+          <span data-design-text-token="label-lg">Notificar tutor com segurança</span>
+        </a>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function checkMatches(e) {
+      e.preventDefault();
+      const box = document.getElementById('match-result');
+      box.classList.remove('hidden');
+      box.classList.add('flex');
+    }
+  </script>
+
+
+</body></html>
